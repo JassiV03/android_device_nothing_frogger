@@ -20,7 +20,7 @@ Camera  | 50 MP wide, 50 MP periscope telephoto (3.5× optical zoom), 8 MP ultra
 NFC     | India(No) Global(Yes)
 
 ### Note
-Only available on the Nothing Phone (4a)
+Only available for the Nothing Phone (4a)
 
 ## Device picture
 
