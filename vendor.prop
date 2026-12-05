@@ -55,6 +55,7 @@ camera.disable_zsl_mode=1
 ro.camera.enableCamera1MaxZsl=1
 ro.camera.disableJpegR=true
 ro.camera.disableHeicUltraHDR=true
+ro.camera.disableJpegR=true
 
 # Display 
 vendor.display.comp_mask=0
